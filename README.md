@@ -5,7 +5,7 @@ It replaces manual Excel/e-mail/Teams registration with a secure platform featur
 
 ![CI](https://github.com/shivika030/EventHub/actions/workflows/ci.yml/badge.svg)
 
-**Live demo:** `https://<your-app>.azurewebsites.net` · **API docs:** `/swagger` · **Health:** `/health`
+**Live demo:** `https://eventhub-shivika030-fhasdmcwbkb9cnea.eastasia-01.azurewebsites.net` · **API docs:** `/swagger` · **Health:** `/health`
 
 ---
 

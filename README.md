@@ -3,7 +3,7 @@
 Full-stack **.NET 8** application for *XYZ Events Pvt Ltd* (Wipro COE .NET Capstone, individual project).
 It replaces manual Excel/e-mail/Teams registration with a secure platform featuring **role-based access**, **capacity control with waitlist**, **booking history** and **reports**.
 
-![CI](https://github.com/<your-username>/EventHub/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/shivika030/EventHub/actions/workflows/ci.yml/badge.svg)
 
 **Live demo:** `https://<your-app>.azurewebsites.net` · **API docs:** `/swagger` · **Health:** `/health`
 
@@ -59,7 +59,7 @@ ASP.NET Core 8 Web API · EF Core 8 · JWT Bearer · BCrypt.Net · Swagger/OpenA
 ## Run locally
 Prerequisite: [.NET 8 SDK](https://dotnet.microsoft.com/download).
 ```bash
-git clone https://github.com/<your-username>/EventHub.git
+git clone https://github.com/shivika030/EventHub.git
 cd EventHub
 dotnet run --project src/EventHub.Api
 # open http://localhost:5080   (Swagger: /swagger)
